@@ -1,0 +1,23 @@
+{
+  "name": "zulu-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "solutions for Zulu coding challenge",
+  "scripts": {
+    "run:all": "npm run run:fibonacci && npm run run:power-set && npm run run:use-on && npm run run:reduce && npm run run:flight && npm run run:weather && npm run run:knapsack && npm run run:balance-load && npm run run:lru",
+    "run:fibonacci": "node src/01_fibonacci.js",
+    "run:power-set": "node src/02_power_set.js",
+    "run:use-on": "node src/03_use_on.js",
+    "run:reduce": "node src/04_reduce_map_filter.js",
+    "run:flight": "node src/05_flight_operations.js",
+    "run:weather": "node src/06_weather_extremes.js",
+    "run:knapsack": "node src/07_knapsack.js",
+    "run:balance-load": "node src/08_balance_load.js",
+    "run:lru": "node src/09_lru_cache.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1",
+    "moment": "^2.30.1"
+  }
+}
